@@ -16,3 +16,7 @@ body,.ad{background:#fcfaf2;color:#3d3b22}
 .ad-note{background:#fff1d0;color:#7a5a10} .ad-line,.ad th,.ad td{border-color:#eeead8}
 .ad h2,.ad h3{color:#3d3b22}
 .ad-ring circle:first-child{stroke:#ece8d2} .ad-ring circle:nth-child(2){stroke:#7f9a3f} .ad-ring text{fill:#3d3b22}
+
+.ad-chips button{background:#fff;color:#4f6a22;border:1.5px solid #c9d3a5;font-weight:600;white-space:nowrap;flex:0 0 auto;min-width:0;padding:0 18px;-webkit-appearance:none;appearance:none}
+.ad-chips button.on{background:#7f9a3f;color:#fff;border-color:#7f9a3f}
+.ad-chips select{flex:1 1 120px;min-width:0;max-width:100%;color:#3d3b22;border:1.5px solid #c9d3a5}
